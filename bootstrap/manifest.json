@@ -1,0 +1,17 @@
+{
+    "name":"My Resume",
+    "short_name":"Resume",
+    "start_url":"index.html",
+    "display":"standalone",
+    "background_color":"skyblue",
+    "theme_color":"black",
+    "icons":[
+        {
+            "src":"icon.png",
+            "sizes":"512x512",
+            "type":"image/png"
+        }
+    ]
+
+
+}

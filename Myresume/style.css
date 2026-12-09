@@ -1,0 +1,40 @@
+/* h1{
+    text-align: center;
+} */
+/* h4{
+    text-align: center;
+} */
+/* hr{
+    border: 2px solid black;
+} */
+/* .skills-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr)
+    gap: 20px;
+    padding: 20px; }*/
+
+/* .soft-skills-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+} */
+/* .education {
+    font-family: Arial, sans-serif;
+}
+.education-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.education-row p{
+    margin: 5px 0;
+}
+.right{
+    text-align: right;
+}
+.lead{
+    font-weight: bold;
+    
+} */
